@@ -9,7 +9,7 @@
 
 <img src="./profile/top-langs.svg">
 
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=AdityaBhattacharya1&theme=react-dark&hide_border=true&bg_color=110121" />
+<img align="center" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AdityaBhattacharya1&theme=react-dark&hide_border=true&bg_color=110121" />
 
 
 
